@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.npm-cache/
+dist/
+build/
+out/
+coverage/
+.env
+.env.local
+*.log
+.DS_Store
